@@ -1,4 +1,4 @@
-# CreatorMind: Project Summary
+# Elevate: Project Summary
  
 A social media engagement agent for content creators that learns from each creator's own results.
  
@@ -6,14 +6,14 @@ A social media engagement agent for content creators that learns from each creat
 Creators repeat their niche, tone and goals to every AI tool, and still get generic advice that ignores what has worked for them before.
  
 ## Solution
-CreatorMind gives every creator a persistent memory bank (Hindsight), so advice gets more personal and more evidence-based with every post.
+Elevate gives every creator a persistent memory bank (Hindsight), so advice gets more personal and more evidence-based with every post.
  
 ## Agents
 Three agents collaborate in a Band Desktop room, powered by OpenCode.
  
 | Agent | Role |
 |---|---|
-| CreatorMind | Recalls memory and drafts posts in the creator's voice |
+| Strategist | Recalls memory and drafts posts in the creator's voice |
 | Reviewer | Checks drafts for voice, repetition, invented claims and safety |
 | Analyst | Finds what works across the creator's past results |
  

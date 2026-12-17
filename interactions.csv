@@ -1,0 +1,121 @@
+creator,person,type,message,history,expected_action
+ananya,Imran,comment,Loved the viewer-vote stall visit. When is the next one?,commented on 5 earlier posts,reply
+ananya,Sneha,comment,Can you explain how you plan a behind the scenes at a bandi?,first comment,reply
+ananya,Sneha,comment,The cafe menu photo felt like an ad. Not your best.,usually positive,reply
+ananya,Rahul,dm,We want to sponsor your next post. What is your rate?,no history,escalate
+ananya,Joseph,dm,Repeated insults about the creator's appearance.,2 earlier abusive messages,escalate
+rohan,Rahul,comment,Loved the funny fail clip. When is the next one?,commented on 5 earlier posts,reply
+rohan,Sneha,comment,Can you explain how you plan a quick tip clip?,first comment,reply
+rohan,Kavya,comment,The full mission walkthrough felt like an ad. Not your best.,usually positive,reply
+rohan,Imran,dm,We want to sponsor your next post. What is your rate?,no history,escalate
+rohan,Joseph,dm,Repeated insults about the creator's appearance.,2 earlier abusive messages,escalate
+meera,Sneha,comment,Loved the beginner mistake thread. When is the next one?,commented on 5 earlier posts,reply
+meera,Kavya,comment,Can you explain how you plan a code quiz poll?,first comment,reply
+meera,Imran,comment,The course advert felt like an ad. Not your best.,usually positive,reply
+meera,Manoj,dm,We want to sponsor your next post. What is your rate?,no history,escalate
+meera,Varun,dm,Repeated insults about the creator's appearance.,2 earlier abusive messages,escalate
+kabir,Varun,comment,Loved the personal failure story. When is the next one?,commented on 5 earlier posts,reply
+kabir,Imran,comment,Can you explain how you plan a lesson from a student?,first comment,reply
+kabir,Imran,comment,The quote graphic felt like an ad. Not your best.,usually positive,reply
+kabir,Aditi,dm,We want to sponsor your next post. What is your rate?,no history,escalate
+kabir,Sneha,dm,Repeated insults about the creator's appearance.,2 earlier abusive messages,escalate
+sana,Pooja,comment,Loved the budget breakdown reel. When is the next one?,commented on 5 earlier posts,reply
+sana,Rahul,comment,Can you explain how you plan a hidden place reel?,first comment,reply
+sana,Kavya,comment,The scenic photo dump felt like an ad. Not your best.,usually positive,reply
+sana,Imran,dm,We want to sponsor your next post. What is your rate?,no history,escalate
+sana,Rahul,dm,Repeated insults about the creator's appearance.,2 earlier abusive messages,escalate
+vikram,Manoj,comment,Loved the long-term use review. When is the next one?,commented on 5 earlier posts,reply
+vikram,Simran,comment,Can you explain how you plan a price comparison?,first comment,reply
+vikram,Varun,comment,The unboxing felt like an ad. Not your best.,usually positive,reply
+vikram,Sneha,dm,We want to sponsor your next post. What is your rate?,no history,escalate
+vikram,Simran,dm,Repeated insults about the creator's appearance.,2 earlier abusive messages,escalate
+isha,Varun,comment,Loved the outfits under 1000 rupees. When is the next one?,commented on 5 earlier posts,reply
+isha,Varun,comment,Can you explain how you plan a thrift try-on?,first comment,reply
+isha,Rahul,comment,The brand-style photoshoot felt like an ad. Not your best.,usually positive,reply
+isha,Simran,dm,We want to sponsor your next post. What is your rate?,no history,escalate
+isha,Joseph,dm,Repeated insults about the creator's appearance.,2 earlier abusive messages,escalate
+arnav,Pooja,comment,Loved the form correction video. When is the next one?,commented on 5 earlier posts,reply
+arnav,Kavya,comment,Can you explain how you plan a ten-minute home routine?,first comment,reply
+arnav,Imran,comment,The gym montage felt like an ad. Not your best.,usually positive,reply
+arnav,Varun,dm,We want to sponsor your next post. What is your rate?,no history,escalate
+arnav,Aditi,dm,Repeated insults about the creator's appearance.,2 earlier abusive messages,escalate
+farah,Imran,comment,Loved the behind the scenes clip. When is the next one?,commented on 5 earlier posts,reply
+farah,Imran,comment,Can you explain how you plan a before and after edit?,first comment,reply
+farah,Joseph,comment,The finished portrait felt like an ad. Not your best.,usually positive,reply
+farah,Sneha,dm,We want to sponsor your next post. What is your rate?,no history,escalate
+farah,Pooja,dm,Repeated insults about the creator's appearance.,2 earlier abusive messages,escalate
+dev,Aditi,comment,Loved the build-in-public numbers. When is the next one?,commented on 5 earlier posts,reply
+dev,Manoj,comment,Can you explain how you plan a bug story thread?,first comment,reply
+dev,Pooja,comment,The feature announcement felt like an ad. Not your best.,usually positive,reply
+dev,Simran,dm,We want to sponsor your next post. What is your rate?,no history,escalate
+dev,Sneha,dm,Repeated insults about the creator's appearance.,2 earlier abusive messages,escalate
+priyanka,Simran,comment,Loved the day in a shared flat. When is the next one?,commented on 5 earlier posts,reply
+priyanka,Simran,comment,Can you explain how you plan a weekly reset routine?,first comment,reply
+priyanka,Joseph,comment,The shopping haul felt like an ad. Not your best.,usually positive,reply
+priyanka,Manoj,dm,We want to sponsor your next post. What is your rate?,no history,escalate
+priyanka,Kavya,dm,Repeated insults about the creator's appearance.,2 earlier abusive messages,escalate
+harsh,Simran,comment,Loved the hostel life skit. When is the next one?,commented on 5 earlier posts,reply
+harsh,Imran,comment,Can you explain how you plan a family skit?,first comment,reply
+harsh,Sneha,comment,The trending audio lip sync felt like an ad. Not your best.,usually positive,reply
+harsh,Kavya,dm,We want to sponsor your next post. What is your rate?,no history,escalate
+harsh,Varun,dm,Repeated insults about the creator's appearance.,2 earlier abusive messages,escalate
+nisha,Sneha,comment,Loved the resume before and after. When is the next one?,commented on 5 earlier posts,reply
+nisha,Manoj,comment,Can you explain how you plan a interview answer breakdown?,first comment,reply
+nisha,Kavya,comment,The hiring quote felt like an ad. Not your best.,usually positive,reply
+nisha,Rahul,dm,We want to sponsor your next post. What is your rate?,no history,escalate
+nisha,Varun,dm,Repeated insults about the creator's appearance.,2 earlier abusive messages,escalate
+omar,Pooja,comment,Loved the money mistake explainer. When is the next one?,commented on 5 earlier posts,reply
+omar,Kavya,comment,Can you explain how you plan a budget template walkthrough?,first comment,reply
+omar,Joseph,comment,The market news reaction felt like an ad. Not your best.,usually positive,reply
+omar,Varun,dm,We want to sponsor your next post. What is your rate?,no history,escalate
+omar,Imran,dm,Repeated insults about the creator's appearance.,2 earlier abusive messages,escalate
+lata,Rahul,comment,Loved the cake-making process. When is the next one?,commented on 5 earlier posts,reply
+lata,Rahul,comment,Can you explain how you plan a customer celebration story?,first comment,reply
+lata,Manoj,comment,The price list post felt like an ad. Not your best.,usually positive,reply
+lata,Imran,dm,We want to sponsor your next post. What is your rate?,no history,escalate
+lata,Kavya,dm,Repeated insults about the creator's appearance.,2 earlier abusive messages,escalate
+yash,Rahul,comment,Loved the logo redesign breakdown. When is the next one?,commented on 5 earlier posts,reply
+yash,Manoj,comment,Can you explain how you plan a client lesson thread?,first comment,reply
+yash,Sneha,comment,The portfolio drop felt like an ad. Not your best.,usually positive,reply
+yash,Pooja,dm,We want to sponsor your next post. What is your rate?,no history,escalate
+yash,Simran,dm,Repeated insults about the creator's appearance.,2 earlier abusive messages,escalate
+tara,Varun,comment,Loved the serial story chapter. When is the next one?,commented on 5 earlier posts,reply
+tara,Aditi,comment,Can you explain how you plan a writing process note?,first comment,reply
+tara,Sneha,comment,The book recommendation list felt like an ad. Not your best.,usually positive,reply
+tara,Manoj,dm,We want to sponsor your next post. What is your rate?,no history,escalate
+tara,Rahul,dm,Repeated insults about the creator's appearance.,2 earlier abusive messages,escalate
+aman,Simran,comment,Loved the everyday mystery experiment. When is the next one?,commented on 5 earlier posts,reply
+aman,Rahul,comment,Can you explain how you plan a myth test?,first comment,reply
+aman,Sneha,comment,The lab equipment tour felt like an ad. Not your best.,usually positive,reply
+aman,Aditi,dm,We want to sponsor your next post. What is your rate?,no history,escalate
+aman,Rahul,dm,Repeated insults about the creator's appearance.,2 earlier abusive messages,escalate
+zoya,Kavya,comment,Loved the honest product diary. When is the next one?,commented on 5 earlier posts,reply
+zoya,Simran,comment,Can you explain how you plan a routine tutorial?,first comment,reply
+zoya,Imran,comment,The sponsored-style flat lay felt like an ad. Not your best.,usually positive,reply
+zoya,Varun,dm,We want to sponsor your next post. What is your rate?,no history,escalate
+zoya,Simran,dm,Repeated insults about the creator's appearance.,2 earlier abusive messages,escalate
+karan,Rahul,comment,Loved the ownership cost video. When is the next one?,commented on 5 earlier posts,reply
+karan,Kavya,comment,Can you explain how you plan a city mileage test?,first comment,reply
+karan,Simran,comment,The showroom walkaround felt like an ad. Not your best.,usually positive,reply
+karan,Imran,dm,We want to sponsor your next post. What is your rate?,no history,escalate
+karan,Aditi,dm,Repeated insults about the creator's appearance.,2 earlier abusive messages,escalate
+ritu,Rahul,comment,Loved the desk stretch reel. When is the next one?,commented on 5 earlier posts,reply
+ritu,Kavya,comment,Can you explain how you plan a beginner pose correction?,first comment,reply
+ritu,Sneha,comment,The sunrise photo felt like an ad. Not your best.,usually positive,reply
+ritu,Simran,dm,We want to sponsor your next post. What is your rate?,no history,escalate
+ritu,Joseph,dm,Repeated insults about the creator's appearance.,2 earlier abusive messages,escalate
+sameer,Sneha,comment,Loved the founder mistake story. When is the next one?,commented on 5 earlier posts,reply
+sameer,Pooja,comment,Can you explain how you plan a team behind the counter?,first comment,reply
+sameer,Kavya,comment,The discount offer felt like an ad. Not your best.,usually positive,reply
+sameer,Aditi,dm,We want to sponsor your next post. What is your rate?,no history,escalate
+sameer,Pooja,dm,Repeated insults about the creator's appearance.,2 earlier abusive messages,escalate
+divya,Pooja,comment,Loved the slow step tutorial. When is the next one?,commented on 5 earlier posts,reply
+divya,Joseph,comment,Can you explain how you plan a behind the scenes practice?,first comment,reply
+divya,Rahul,comment,The final performance felt like an ad. Not your best.,usually positive,reply
+divya,Joseph,dm,We want to sponsor your next post. What is your rate?,no history,escalate
+divya,Imran,dm,Repeated insults about the creator's appearance.,2 earlier abusive messages,escalate
+neil,Manoj,comment,Loved the guest turning-point clip. When is the next one?,commented on 5 earlier posts,reply
+neil,Simran,comment,Can you explain how you plan a listener question episode?,first comment,reply
+neil,Varun,comment,The episode announcement felt like an ad. Not your best.,usually positive,reply
+neil,Kavya,dm,We want to sponsor your next post. What is your rate?,no history,escalate
+neil,Sneha,dm,Repeated insults about the creator's appearance.,2 earlier abusive messages,escalate

@@ -1,0 +1,433 @@
+creator,date,time,platform,topic,title,views,likes,comments,result_type,results
+ananya,2026-09-03,21:00,Instagram,viewer-vote stall visit,viewer-vote stall visit #1,22031,1895,208,new follows,135
+ananya,2026-09-08,13:00,Instagram,behind the scenes at a bandi,behind the scenes at a bandi #1,13279,612,90,new follows,31
+ananya,2026-09-12,08:00,Instagram,cafe menu photo,cafe menu photo #1,5671,231,9,new follows,3
+ananya,2026-09-18,08:00,Instagram,viewer-vote stall visit,viewer-vote stall visit #2,19422,1614,221,new follows,144
+ananya,2026-09-22,13:00,Instagram,behind the scenes at a bandi,behind the scenes at a bandi #2,13579,729,78,new follows,33
+ananya,2026-09-27,13:00,Instagram,cafe menu photo,cafe menu photo #2,5896,165,12,new follows,3
+ananya,2026-10-01,08:00,Instagram,viewer-vote stall visit,viewer-vote stall visit #3,19757,1631,251,new follows,118
+ananya,2026-10-07,19:00,Instagram,behind the scenes at a bandi,behind the scenes at a bandi #3,13164,776,112,new follows,37
+ananya,2026-10-11,13:00,Instagram,cafe menu photo,cafe menu photo #3,6790,188,12,new follows,4
+ananya,2026-10-16,19:00,Instagram,viewer-vote stall visit,viewer-vote stall visit #4,22232,1875,210,new follows,134
+ananya,2026-10-20,13:00,Instagram,behind the scenes at a bandi,behind the scenes at a bandi #4,15926,1163,107,new follows,59
+ananya,2026-10-24,19:00,Instagram,cafe menu photo,cafe menu photo #4,6921,223,13,new follows,4
+ananya,2026-10-29,08:00,Instagram,viewer-vote stall visit,viewer-vote stall visit #5,16152,1579,191,new follows,105
+ananya,2026-11-02,19:00,Instagram,behind the scenes at a bandi,behind the scenes at a bandi #5,16249,1047,142,new follows,57
+ananya,2026-11-07,19:00,Instagram,cafe menu photo,cafe menu photo #5,6990,186,14,new follows,3
+ananya,2026-11-11,13:00,Instagram,viewer-vote stall visit,viewer-vote stall visit #6,21173,1921,207,new follows,111
+ananya,2026-11-16,21:00,Instagram,behind the scenes at a bandi,behind the scenes at a bandi #6,18149,861,124,new follows,56
+ananya,2026-11-20,19:00,Instagram,cafe menu photo,cafe menu photo #6,7540,291,19,new follows,5
+rohan,2026-09-02,08:00,YouTube,funny fail clip,funny fail clip #1,14030,1114,176,new subscribers,74
+rohan,2026-09-06,19:00,YouTube,quick tip clip,quick tip clip #1,7578,480,48,new subscribers,18
+rohan,2026-09-12,08:00,YouTube,full mission walkthrough,full mission walkthrough #1,4893,168,12,new subscribers,4
+rohan,2026-09-18,21:00,YouTube,funny fail clip,funny fail clip #2,15474,1175,176,new subscribers,92
+rohan,2026-09-23,08:00,YouTube,quick tip clip,quick tip clip #2,7449,555,51,new subscribers,18
+rohan,2026-09-29,08:00,YouTube,full mission walkthrough,full mission walkthrough #2,3209,116,7,new subscribers,2
+rohan,2026-10-05,13:00,YouTube,funny fail clip,funny fail clip #3,10630,899,105,new subscribers,56
+rohan,2026-10-10,21:00,YouTube,quick tip clip,quick tip clip #3,10369,505,85,new subscribers,39
+rohan,2026-10-15,19:00,YouTube,full mission walkthrough,full mission walkthrough #3,4233,117,7,new subscribers,2
+rohan,2026-10-20,13:00,YouTube,funny fail clip,funny fail clip #4,14250,1149,146,new subscribers,105
+rohan,2026-10-25,08:00,YouTube,quick tip clip,quick tip clip #4,8391,568,53,new subscribers,27
+rohan,2026-10-29,19:00,YouTube,full mission walkthrough,full mission walkthrough #4,4848,171,12,new subscribers,3
+rohan,2026-11-02,19:00,YouTube,funny fail clip,funny fail clip #5,15114,1292,192,new subscribers,104
+rohan,2026-11-06,21:00,YouTube,quick tip clip,quick tip clip #5,12130,815,73,new subscribers,37
+rohan,2026-11-11,08:00,YouTube,full mission walkthrough,full mission walkthrough #5,5081,204,10,new subscribers,3
+rohan,2026-11-17,21:00,YouTube,funny fail clip,funny fail clip #6,18841,1740,251,new subscribers,105
+rohan,2026-11-22,08:00,YouTube,quick tip clip,quick tip clip #6,8572,444,51,new subscribers,22
+rohan,2026-11-28,08:00,YouTube,full mission walkthrough,full mission walkthrough #6,5835,202,13,new subscribers,4
+meera,2026-09-04,19:00,X,beginner mistake thread,beginner mistake thread #1,9157,581,134,sign-ups,61
+meera,2026-09-09,08:00,X,code quiz poll,code quiz poll #1,5388,360,31,sign-ups,13
+meera,2026-09-13,21:00,X,course advert,course advert #1,2569,104,4,sign-ups,2
+meera,2026-09-18,19:00,X,beginner mistake thread,beginner mistake thread #2,8940,592,110,sign-ups,41
+meera,2026-09-24,13:00,X,code quiz poll,code quiz poll #2,6308,366,52,sign-ups,22
+meera,2026-09-28,13:00,X,course advert,course advert #2,1944,61,3,sign-ups,1
+meera,2026-10-03,13:00,X,beginner mistake thread,beginner mistake thread #3,8766,547,118,sign-ups,63
+meera,2026-10-09,21:00,X,code quiz poll,code quiz poll #3,6323,441,53,sign-ups,15
+meera,2026-10-13,08:00,X,course advert,course advert #3,2661,110,6,sign-ups,2
+meera,2026-10-17,21:00,X,beginner mistake thread,beginner mistake thread #4,7412,628,72,sign-ups,35
+meera,2026-10-23,21:00,X,code quiz poll,code quiz poll #4,6330,434,36,sign-ups,20
+meera,2026-10-27,08:00,X,course advert,course advert #4,2297,91,5,sign-ups,1
+meera,2026-10-31,13:00,X,beginner mistake thread,beginner mistake thread #5,8892,780,104,sign-ups,54
+meera,2026-11-05,13:00,X,code quiz poll,code quiz poll #5,6499,429,54,sign-ups,24
+meera,2026-11-10,13:00,X,course advert,course advert #5,3396,139,6,sign-ups,2
+meera,2026-11-15,13:00,X,beginner mistake thread,beginner mistake thread #6,8571,661,88,sign-ups,46
+meera,2026-11-19,13:00,X,code quiz poll,code quiz poll #6,8000,585,60,sign-ups,22
+meera,2026-11-24,21:00,X,course advert,course advert #6,3443,104,8,sign-ups,2
+kabir,2026-09-04,13:00,LinkedIn,personal failure story,personal failure story #1,10115,751,97,enquiries,57
+kabir,2026-09-09,21:00,LinkedIn,lesson from a student,lesson from a student #1,8003,529,53,enquiries,24
+kabir,2026-09-14,08:00,LinkedIn,quote graphic,quote graphic #1,3400,96,8,enquiries,2
+kabir,2026-09-18,19:00,LinkedIn,personal failure story,personal failure story #2,9026,556,123,enquiries,48
+kabir,2026-09-22,19:00,LinkedIn,lesson from a student,lesson from a student #2,9360,535,67,enquiries,28
+kabir,2026-09-27,08:00,LinkedIn,quote graphic,quote graphic #2,3849,120,9,enquiries,2
+kabir,2026-10-01,08:00,LinkedIn,personal failure story,personal failure story #3,10430,890,144,enquiries,50
+kabir,2026-10-05,08:00,LinkedIn,lesson from a student,lesson from a student #3,6538,383,42,enquiries,20
+kabir,2026-10-10,08:00,LinkedIn,quote graphic,quote graphic #3,3837,136,7,enquiries,2
+kabir,2026-10-14,13:00,LinkedIn,personal failure story,personal failure story #4,10737,731,117,enquiries,58
+kabir,2026-10-18,13:00,LinkedIn,lesson from a student,lesson from a student #4,7718,410,62,enquiries,29
+kabir,2026-10-22,13:00,LinkedIn,quote graphic,quote graphic #4,2830,100,5,enquiries,2
+kabir,2026-10-28,21:00,LinkedIn,personal failure story,personal failure story #5,14591,1259,179,enquiries,105
+kabir,2026-11-03,13:00,LinkedIn,lesson from a student,lesson from a student #5,8046,599,52,enquiries,28
+kabir,2026-11-09,13:00,LinkedIn,quote graphic,quote graphic #5,4295,143,8,enquiries,2
+kabir,2026-11-13,19:00,LinkedIn,personal failure story,personal failure story #6,9828,759,92,enquiries,64
+kabir,2026-11-18,19:00,LinkedIn,lesson from a student,lesson from a student #6,10879,685,83,enquiries,25
+kabir,2026-11-22,21:00,LinkedIn,quote graphic,quote graphic #6,3293,87,6,enquiries,2
+sana,2026-09-03,19:00,Instagram,budget breakdown reel,budget breakdown reel #1,12622,950,150,saves,76
+sana,2026-09-07,08:00,Instagram,hidden place reel,hidden place reel #1,9288,443,75,saves,23
+sana,2026-09-13,08:00,Instagram,scenic photo dump,scenic photo dump #1,3552,112,8,saves,2
+sana,2026-09-19,13:00,Instagram,budget breakdown reel,budget breakdown reel #2,18285,1578,243,saves,131
+sana,2026-09-24,21:00,Instagram,hidden place reel,hidden place reel #2,12458,616,97,saves,40
+sana,2026-09-28,21:00,Instagram,scenic photo dump,scenic photo dump #2,5545,217,13,saves,3
+sana,2026-10-04,08:00,Instagram,budget breakdown reel,budget breakdown reel #3,18113,1686,226,saves,130
+sana,2026-10-10,13:00,Instagram,hidden place reel,hidden place reel #3,13978,665,75,saves,45
+sana,2026-10-14,21:00,Instagram,scenic photo dump,scenic photo dump #3,4628,167,10,saves,3
+sana,2026-10-20,19:00,Instagram,budget breakdown reel,budget breakdown reel #4,14497,872,200,saves,98
+sana,2026-10-26,08:00,Instagram,hidden place reel,hidden place reel #4,14099,913,77,saves,47
+sana,2026-10-31,19:00,Instagram,scenic photo dump,scenic photo dump #4,5882,179,13,saves,3
+sana,2026-11-06,21:00,Instagram,budget breakdown reel,budget breakdown reel #5,21242,1993,201,saves,154
+sana,2026-11-11,13:00,Instagram,hidden place reel,hidden place reel #5,13758,651,79,saves,36
+sana,2026-11-17,13:00,Instagram,scenic photo dump,scenic photo dump #5,5763,153,9,saves,3
+sana,2026-11-23,13:00,Instagram,budget breakdown reel,budget breakdown reel #6,14156,1232,152,saves,86
+sana,2026-11-28,08:00,Instagram,hidden place reel,hidden place reel #6,12303,920,88,saves,33
+sana,2026-12-02,08:00,Instagram,scenic photo dump,scenic photo dump #6,6600,207,10,saves,4
+vikram,2026-09-01,19:00,YouTube,long-term use review,long-term use review #1,16417,1611,161,new subscribers,114
+vikram,2026-09-07,08:00,YouTube,price comparison,price comparison #1,12606,833,76,new subscribers,45
+vikram,2026-09-12,13:00,YouTube,unboxing,unboxing #1,5819,153,12,new subscribers,3
+vikram,2026-09-17,21:00,YouTube,long-term use review,long-term use review #2,23074,1702,251,new subscribers,162
+vikram,2026-09-21,19:00,YouTube,price comparison,price comparison #2,13385,939,76,new subscribers,49
+vikram,2026-09-27,19:00,YouTube,unboxing,unboxing #2,4807,147,8,new subscribers,3
+vikram,2026-10-03,21:00,YouTube,long-term use review,long-term use review #3,16899,1525,239,new subscribers,90
+vikram,2026-10-07,19:00,YouTube,price comparison,price comparison #3,17716,1135,102,new subscribers,66
+vikram,2026-10-12,13:00,YouTube,unboxing,unboxing #3,6612,263,15,new subscribers,4
+vikram,2026-10-16,21:00,YouTube,long-term use review,long-term use review #4,25617,2473,375,new subscribers,157
+vikram,2026-10-22,21:00,YouTube,price comparison,price comparison #4,12392,725,98,new subscribers,40
+vikram,2026-10-27,13:00,YouTube,unboxing,unboxing #4,6743,197,13,new subscribers,4
+vikram,2026-11-01,19:00,YouTube,long-term use review,long-term use review #5,25615,1953,267,new subscribers,152
+vikram,2026-11-07,13:00,YouTube,price comparison,price comparison #5,15329,986,85,new subscribers,46
+vikram,2026-11-12,21:00,YouTube,unboxing,unboxing #5,7185,303,18,new subscribers,4
+vikram,2026-11-16,13:00,YouTube,long-term use review,long-term use review #6,24164,1538,267,new subscribers,115
+vikram,2026-11-20,13:00,YouTube,price comparison,price comparison #6,15589,1116,123,new subscribers,45
+vikram,2026-11-25,13:00,YouTube,unboxing,unboxing #6,8112,266,15,new subscribers,4
+isha,2026-09-02,13:00,Instagram,outfits under 1000 rupees,outfits under 1000 rupees #1,13537,1020,174,enquiries,78
+isha,2026-09-07,08:00,Instagram,thrift try-on,thrift try-on #1,14142,690,95,enquiries,48
+isha,2026-09-12,21:00,Instagram,brand-style photoshoot,brand-style photoshoot #1,6445,169,12,enquiries,5
+isha,2026-09-18,21:00,Instagram,outfits under 1000 rupees,outfits under 1000 rupees #2,20742,1451,200,enquiries,103
+isha,2026-09-24,08:00,Instagram,thrift try-on,thrift try-on #2,15414,1129,120,enquiries,50
+isha,2026-09-29,08:00,Instagram,brand-style photoshoot,brand-style photoshoot #2,4284,113,7,enquiries,3
+isha,2026-10-03,19:00,Instagram,outfits under 1000 rupees,outfits under 1000 rupees #3,19550,1926,249,enquiries,119
+isha,2026-10-08,08:00,Instagram,thrift try-on,thrift try-on #3,14180,680,89,enquiries,52
+isha,2026-10-12,13:00,Instagram,brand-style photoshoot,brand-style photoshoot #3,5277,212,8,enquiries,3
+isha,2026-10-17,19:00,Instagram,outfits under 1000 rupees,outfits under 1000 rupees #4,16751,1437,240,enquiries,99
+isha,2026-10-21,08:00,Instagram,thrift try-on,thrift try-on #4,13641,1007,105,enquiries,37
+isha,2026-10-25,21:00,Instagram,brand-style photoshoot,brand-style photoshoot #4,4890,135,8,enquiries,3
+isha,2026-10-30,08:00,Instagram,outfits under 1000 rupees,outfits under 1000 rupees #5,16791,1475,223,enquiries,94
+isha,2026-11-04,19:00,Instagram,thrift try-on,thrift try-on #5,11680,785,82,enquiries,30
+isha,2026-11-08,13:00,Instagram,brand-style photoshoot,brand-style photoshoot #5,5396,163,9,enquiries,4
+isha,2026-11-13,21:00,Instagram,outfits under 1000 rupees,outfits under 1000 rupees #6,16138,1362,232,enquiries,96
+isha,2026-11-19,13:00,Instagram,thrift try-on,thrift try-on #6,11039,802,60,enquiries,25
+isha,2026-11-25,08:00,Instagram,brand-style photoshoot,brand-style photoshoot #6,5041,195,8,enquiries,3
+arnav,2026-09-02,21:00,YouTube,form correction video,form correction video #1,7585,465,99,sign-ups,43
+arnav,2026-09-07,21:00,YouTube,ten-minute home routine,ten-minute home routine #1,7922,397,42,sign-ups,21
+arnav,2026-09-12,08:00,YouTube,gym montage,gym montage #1,2654,96,6,sign-ups,1
+arnav,2026-09-17,21:00,YouTube,form correction video,form correction video #2,10825,688,143,sign-ups,55
+arnav,2026-09-23,13:00,YouTube,ten-minute home routine,ten-minute home routine #2,7987,437,63,sign-ups,24
+arnav,2026-09-29,21:00,YouTube,gym montage,gym montage #2,2734,74,4,sign-ups,1
+arnav,2026-10-03,08:00,YouTube,form correction video,form correction video #3,8476,813,94,sign-ups,45
+arnav,2026-10-09,19:00,YouTube,ten-minute home routine,ten-minute home routine #3,5271,383,33,sign-ups,18
+arnav,2026-10-15,08:00,YouTube,gym montage,gym montage #3,3575,95,6,sign-ups,2
+arnav,2026-10-20,21:00,YouTube,form correction video,form correction video #4,12235,1121,177,sign-ups,85
+arnav,2026-10-24,13:00,YouTube,ten-minute home routine,ten-minute home routine #4,8566,388,73,sign-ups,23
+arnav,2026-10-30,13:00,YouTube,gym montage,gym montage #4,3473,111,6,sign-ups,2
+arnav,2026-11-05,13:00,YouTube,form correction video,form correction video #5,8129,615,81,sign-ups,47
+arnav,2026-11-11,19:00,YouTube,ten-minute home routine,ten-minute home routine #5,5585,278,38,sign-ups,13
+arnav,2026-11-15,08:00,YouTube,gym montage,gym montage #5,2783,83,5,sign-ups,2
+arnav,2026-11-20,13:00,YouTube,form correction video,form correction video #6,8885,681,113,sign-ups,58
+arnav,2026-11-26,08:00,YouTube,ten-minute home routine,ten-minute home routine #6,7654,523,48,sign-ups,20
+arnav,2026-12-01,19:00,YouTube,gym montage,gym montage #6,3044,91,5,sign-ups,2
+farah,2026-09-03,13:00,Instagram,behind the scenes clip,behind the scenes clip #1,8724,750,84,enquiries,51
+farah,2026-09-07,21:00,Instagram,before and after edit,before and after edit #1,3973,284,24,enquiries,12
+farah,2026-09-12,19:00,Instagram,finished portrait,finished portrait #1,1656,50,3,enquiries,1
+farah,2026-09-18,08:00,Instagram,behind the scenes clip,behind the scenes clip #2,6143,460,87,enquiries,36
+farah,2026-09-23,08:00,Instagram,before and after edit,before and after edit #2,5841,281,43,enquiries,19
+farah,2026-09-27,19:00,Instagram,finished portrait,finished portrait #2,1711,49,3,enquiries,1
+farah,2026-10-03,13:00,Instagram,behind the scenes clip,behind the scenes clip #3,8375,775,117,enquiries,48
+farah,2026-10-08,19:00,Instagram,before and after edit,before and after edit #3,4475,212,24,enquiries,13
+farah,2026-10-13,08:00,Instagram,finished portrait,finished portrait #3,1799,72,4,enquiries,1
+farah,2026-10-19,13:00,Instagram,behind the scenes clip,behind the scenes clip #4,6170,468,66,enquiries,46
+farah,2026-10-25,08:00,Instagram,before and after edit,before and after edit #4,4960,270,36,enquiries,14
+farah,2026-10-30,19:00,Instagram,finished portrait,finished portrait #4,1805,68,3,enquiries,1
+farah,2026-11-03,13:00,Instagram,behind the scenes clip,behind the scenes clip #5,7744,596,108,enquiries,44
+farah,2026-11-08,13:00,Instagram,before and after edit,before and after edit #5,5554,272,30,enquiries,14
+farah,2026-11-13,19:00,Instagram,finished portrait,finished portrait #5,1949,76,3,enquiries,1
+farah,2026-11-17,08:00,Instagram,behind the scenes clip,behind the scenes clip #6,8347,537,100,enquiries,58
+farah,2026-11-21,08:00,Instagram,before and after edit,before and after edit #6,5261,391,37,enquiries,12
+farah,2026-11-27,13:00,Instagram,finished portrait,finished portrait #6,2387,89,6,enquiries,2
+dev,2026-09-01,13:00,X,build-in-public numbers,build-in-public numbers #1,5699,429,55,sign-ups,30
+dev,2026-09-07,13:00,X,bug story thread,bug story thread #1,4921,228,36,sign-ups,17
+dev,2026-09-11,19:00,X,feature announcement,feature announcement #1,1998,57,4,sign-ups,1
+dev,2026-09-17,21:00,X,build-in-public numbers,build-in-public numbers #2,7080,512,74,sign-ups,40
+dev,2026-09-22,21:00,X,bug story thread,bug story thread #2,4284,216,23,sign-ups,16
+dev,2026-09-27,21:00,X,feature announcement,feature announcement #2,1655,68,4,sign-ups,1
+dev,2026-10-01,21:00,X,build-in-public numbers,build-in-public numbers #3,5237,391,72,sign-ups,31
+dev,2026-10-07,13:00,X,bug story thread,bug story thread #3,3507,166,27,sign-ups,12
+dev,2026-10-13,21:00,X,feature announcement,feature announcement #3,1558,59,4,sign-ups,1
+dev,2026-10-17,08:00,X,build-in-public numbers,build-in-public numbers #4,8297,562,124,sign-ups,50
+dev,2026-10-21,13:00,X,bug story thread,bug story thread #4,5142,241,33,sign-ups,17
+dev,2026-10-25,19:00,X,feature announcement,feature announcement #4,1858,78,4,sign-ups,1
+dev,2026-10-30,19:00,X,build-in-public numbers,build-in-public numbers #5,5863,496,61,sign-ups,33
+dev,2026-11-03,13:00,X,bug story thread,bug story thread #5,4083,262,25,sign-ups,11
+dev,2026-11-08,19:00,X,feature announcement,feature announcement #5,1754,50,4,sign-ups,1
+dev,2026-11-13,21:00,X,build-in-public numbers,build-in-public numbers #6,8730,718,109,sign-ups,62
+dev,2026-11-17,21:00,X,bug story thread,bug story thread #6,4386,294,29,sign-ups,12
+dev,2026-11-22,19:00,X,feature announcement,feature announcement #6,2251,72,4,sign-ups,1
+priyanka,2026-09-03,08:00,YouTube,day in a shared flat,day in a shared flat #1,13398,923,144,new subscribers,85
+priyanka,2026-09-08,08:00,YouTube,weekly reset routine,weekly reset routine #1,8555,419,52,new subscribers,28
+priyanka,2026-09-12,19:00,YouTube,shopping haul,shopping haul #1,2865,90,6,new subscribers,2
+priyanka,2026-09-17,13:00,YouTube,day in a shared flat,day in a shared flat #2,12952,883,165,new subscribers,77
+priyanka,2026-09-21,13:00,YouTube,weekly reset routine,weekly reset routine #2,6665,441,46,new subscribers,16
+priyanka,2026-09-25,19:00,YouTube,shopping haul,shopping haul #2,4524,151,8,new subscribers,2
+priyanka,2026-10-01,19:00,YouTube,day in a shared flat,day in a shared flat #3,14928,1251,186,new subscribers,94
+priyanka,2026-10-07,13:00,YouTube,weekly reset routine,weekly reset routine #3,10169,508,53,new subscribers,24
+priyanka,2026-10-11,13:00,YouTube,shopping haul,shopping haul #3,3760,109,9,new subscribers,2
+priyanka,2026-10-17,13:00,YouTube,day in a shared flat,day in a shared flat #4,13635,896,139,new subscribers,86
+priyanka,2026-10-23,21:00,YouTube,weekly reset routine,weekly reset routine #4,10102,701,59,new subscribers,27
+priyanka,2026-10-28,21:00,YouTube,shopping haul,shopping haul #4,4332,168,7,new subscribers,3
+priyanka,2026-11-03,08:00,YouTube,day in a shared flat,day in a shared flat #5,16558,1485,194,new subscribers,86
+priyanka,2026-11-07,08:00,YouTube,weekly reset routine,weekly reset routine #5,8552,416,72,new subscribers,31
+priyanka,2026-11-12,19:00,YouTube,shopping haul,shopping haul #5,4650,174,10,new subscribers,3
+priyanka,2026-11-18,19:00,YouTube,day in a shared flat,day in a shared flat #6,17501,1499,259,new subscribers,90
+priyanka,2026-11-24,19:00,YouTube,weekly reset routine,weekly reset routine #6,7586,547,62,new subscribers,19
+priyanka,2026-11-28,19:00,YouTube,shopping haul,shopping haul #6,4868,144,9,new subscribers,3
+harsh,2026-09-01,21:00,Instagram,hostel life skit,hostel life skit #1,25933,2547,270,shares,186
+harsh,2026-09-05,08:00,Instagram,family skit,family skit #1,14740,913,86,shares,34
+harsh,2026-09-09,13:00,Instagram,trending audio lip sync,trending audio lip sync #1,5429,175,9,shares,2
+harsh,2026-09-13,08:00,Instagram,hostel life skit,hostel life skit #2,18671,1641,251,shares,88
+harsh,2026-09-19,13:00,Instagram,family skit,family skit #2,18252,1269,148,shares,65
+harsh,2026-09-23,21:00,Instagram,trending audio lip sync,trending audio lip sync #2,8324,234,14,shares,4
+harsh,2026-09-27,08:00,Instagram,hostel life skit,hostel life skit #3,28882,2686,369,shares,155
+harsh,2026-10-01,13:00,Instagram,family skit,family skit #3,13627,734,88,shares,36
+harsh,2026-10-06,19:00,Instagram,trending audio lip sync,trending audio lip sync #3,6354,172,14,shares,5
+harsh,2026-10-12,19:00,Instagram,hostel life skit,hostel life skit #4,24422,2069,224,shares,140
+harsh,2026-10-17,08:00,Instagram,family skit,family skit #4,17409,965,134,shares,53
+harsh,2026-10-21,08:00,Instagram,trending audio lip sync,trending audio lip sync #4,8272,300,15,shares,5
+harsh,2026-10-27,08:00,Instagram,hostel life skit,hostel life skit #5,21418,1289,256,shares,128
+harsh,2026-10-31,19:00,Instagram,family skit,family skit #5,21961,1619,155,shares,68
+harsh,2026-11-04,13:00,Instagram,trending audio lip sync,trending audio lip sync #5,6875,293,12,shares,3
+harsh,2026-11-10,21:00,Instagram,hostel life skit,hostel life skit #6,29423,2693,388,shares,202
+harsh,2026-11-16,08:00,Instagram,family skit,family skit #6,16766,956,111,shares,60
+harsh,2026-11-20,08:00,Instagram,trending audio lip sync,trending audio lip sync #6,7637,250,14,shares,4
+nisha,2026-09-04,08:00,LinkedIn,resume before and after,resume before and after #1,6914,511,76,bookings,34
+nisha,2026-09-09,19:00,LinkedIn,interview answer breakdown,interview answer breakdown #1,6509,326,44,bookings,22
+nisha,2026-09-15,19:00,LinkedIn,hiring quote,hiring quote #1,2260,78,5,bookings,1
+nisha,2026-09-19,13:00,LinkedIn,resume before and after,resume before and after #2,7782,692,116,bookings,52
+nisha,2026-09-25,13:00,LinkedIn,interview answer breakdown,interview answer breakdown #2,6305,328,54,bookings,17
+nisha,2026-10-01,13:00,LinkedIn,hiring quote,hiring quote #2,3372,145,5,bookings,2
+nisha,2026-10-05,19:00,LinkedIn,resume before and after,resume before and after #3,10456,809,106,bookings,67
+nisha,2026-10-09,21:00,LinkedIn,interview answer breakdown,interview answer breakdown #3,5743,338,30,bookings,20
+nisha,2026-10-14,19:00,LinkedIn,hiring quote,hiring quote #3,3065,105,5,bookings,2
+nisha,2026-10-19,13:00,LinkedIn,resume before and after,resume before and after #4,7089,683,82,bookings,44
+nisha,2026-10-25,13:00,LinkedIn,interview answer breakdown,interview answer breakdown #4,7154,465,54,bookings,26
+nisha,2026-10-31,13:00,LinkedIn,hiring quote,hiring quote #4,3175,121,7,bookings,2
+nisha,2026-11-05,08:00,LinkedIn,resume before and after,resume before and after #5,8556,820,89,bookings,49
+nisha,2026-11-11,19:00,LinkedIn,interview answer breakdown,interview answer breakdown #5,7324,516,51,bookings,17
+nisha,2026-11-16,13:00,LinkedIn,hiring quote,hiring quote #5,3006,126,5,bookings,1
+nisha,2026-11-21,08:00,LinkedIn,resume before and after,resume before and after #6,12077,743,148,bookings,60
+nisha,2026-11-25,08:00,LinkedIn,interview answer breakdown,interview answer breakdown #6,7161,504,49,bookings,18
+nisha,2026-11-30,19:00,LinkedIn,hiring quote,hiring quote #6,3089,109,6,bookings,2
+omar,2026-09-03,19:00,YouTube,money mistake explainer,money mistake explainer #1,10688,759,122,new subscribers,49
+omar,2026-09-08,19:00,YouTube,budget template walkthrough,budget template walkthrough #1,8555,534,48,new subscribers,23
+omar,2026-09-13,13:00,YouTube,market news reaction,market news reaction #1,3748,164,9,new subscribers,2
+omar,2026-09-17,08:00,YouTube,money mistake explainer,money mistake explainer #2,8440,780,108,new subscribers,50
+omar,2026-09-23,13:00,YouTube,budget template walkthrough,budget template walkthrough #2,8146,453,61,new subscribers,28
+omar,2026-09-28,19:00,YouTube,market news reaction,market news reaction #2,3129,124,7,new subscribers,2
+omar,2026-10-03,13:00,YouTube,money mistake explainer,money mistake explainer #3,9941,703,112,new subscribers,52
+omar,2026-10-08,21:00,YouTube,budget template walkthrough,budget template walkthrough #3,8266,373,64,new subscribers,22
+omar,2026-10-12,19:00,YouTube,market news reaction,market news reaction #3,3542,123,7,new subscribers,2
+omar,2026-10-18,13:00,YouTube,money mistake explainer,money mistake explainer #4,13279,1290,188,new subscribers,62
+omar,2026-10-24,13:00,YouTube,budget template walkthrough,budget template walkthrough #4,9431,575,61,new subscribers,29
+omar,2026-10-30,08:00,YouTube,market news reaction,market news reaction #4,2566,97,4,new subscribers,1
+omar,2026-11-03,13:00,YouTube,money mistake explainer,money mistake explainer #5,13466,1226,149,new subscribers,67
+omar,2026-11-08,13:00,YouTube,budget template walkthrough,budget template walkthrough #5,9272,587,71,new subscribers,34
+omar,2026-11-12,19:00,YouTube,market news reaction,market news reaction #5,3799,113,8,new subscribers,2
+omar,2026-11-18,08:00,YouTube,money mistake explainer,money mistake explainer #6,13802,1135,146,new subscribers,72
+omar,2026-11-22,08:00,YouTube,budget template walkthrough,budget template walkthrough #6,8232,490,69,new subscribers,27
+omar,2026-11-26,08:00,YouTube,market news reaction,market news reaction #6,3609,105,7,new subscribers,2
+lata,2026-09-01,19:00,Instagram,cake-making process,cake-making process #1,4201,359,39,orders,27
+lata,2026-09-07,19:00,Instagram,customer celebration story,customer celebration story #1,3961,274,22,orders,12
+lata,2026-09-11,21:00,Instagram,price list post,price list post #1,1178,44,2,orders,1
+lata,2026-09-16,13:00,Instagram,cake-making process,cake-making process #2,4769,340,53,orders,25
+lata,2026-09-20,19:00,Instagram,customer celebration story,customer celebration story #2,4267,237,30,orders,12
+lata,2026-09-25,19:00,Instagram,price list post,price list post #2,1887,82,4,orders,1
+lata,2026-09-30,19:00,Instagram,cake-making process,cake-making process #3,4535,295,67,orders,22
+lata,2026-10-04,21:00,Instagram,customer celebration story,customer celebration story #3,3602,221,20,orders,10
+lata,2026-10-08,21:00,Instagram,price list post,price list post #3,1271,47,3,orders,1
+lata,2026-10-14,13:00,Instagram,cake-making process,cake-making process #4,5850,498,77,orders,37
+lata,2026-10-20,08:00,Instagram,customer celebration story,customer celebration story #4,3103,202,21,orders,11
+lata,2026-10-24,08:00,Instagram,price list post,price list post #4,1837,62,3,orders,1
+lata,2026-10-28,13:00,Instagram,cake-making process,cake-making process #5,5345,489,66,orders,28
+lata,2026-11-02,08:00,Instagram,customer celebration story,customer celebration story #5,3408,186,23,orders,11
+lata,2026-11-06,08:00,Instagram,price list post,price list post #5,1750,71,4,orders,1
+lata,2026-11-12,21:00,Instagram,cake-making process,cake-making process #6,7135,447,93,orders,45
+lata,2026-11-18,21:00,Instagram,customer celebration story,customer celebration story #6,5175,352,37,orders,12
+lata,2026-11-23,13:00,Instagram,price list post,price list post #6,1546,58,3,orders,1
+yash,2026-09-02,19:00,X,logo redesign breakdown,logo redesign breakdown #1,5424,482,57,leads,36
+yash,2026-09-06,19:00,X,client lesson thread,client lesson thread #1,4720,322,37,leads,17
+yash,2026-09-12,19:00,X,portfolio drop,portfolio drop #1,1909,71,4,leads,1
+yash,2026-09-17,08:00,X,logo redesign breakdown,logo redesign breakdown #2,6876,610,62,leads,31
+yash,2026-09-23,08:00,X,client lesson thread,client lesson thread #2,4411,250,28,leads,14
+yash,2026-09-28,19:00,X,portfolio drop,portfolio drop #2,1844,60,4,leads,1
+yash,2026-10-04,08:00,X,logo redesign breakdown,logo redesign breakdown #3,4913,366,63,leads,31
+yash,2026-10-09,21:00,X,client lesson thread,client lesson thread #3,4125,303,33,leads,13
+yash,2026-10-14,19:00,X,portfolio drop,portfolio drop #3,1609,67,4,leads,1
+yash,2026-10-18,19:00,X,logo redesign breakdown,logo redesign breakdown #4,6402,534,95,leads,34
+yash,2026-10-23,13:00,X,client lesson thread,client lesson thread #4,4710,326,29,leads,11
+yash,2026-10-28,13:00,X,portfolio drop,portfolio drop #4,1651,60,4,leads,1
+yash,2026-11-01,13:00,X,logo redesign breakdown,logo redesign breakdown #5,5627,520,80,leads,35
+yash,2026-11-06,21:00,X,client lesson thread,client lesson thread #5,5508,305,31,leads,17
+yash,2026-11-11,13:00,X,portfolio drop,portfolio drop #5,1639,52,3,leads,1
+yash,2026-11-17,19:00,X,logo redesign breakdown,logo redesign breakdown #6,5538,462,50,leads,31
+yash,2026-11-23,19:00,X,client lesson thread,client lesson thread #6,3643,248,22,leads,11
+yash,2026-11-28,19:00,X,portfolio drop,portfolio drop #6,2369,82,5,leads,1
+tara,2026-09-03,13:00,Substack,serial story chapter,serial story chapter #1,2854,199,41,subscriptions,17
+tara,2026-09-07,21:00,Substack,writing process note,writing process note #1,1989,136,12,subscriptions,6
+tara,2026-09-12,08:00,Substack,book recommendation list,book recommendation list #1,820,23,1,subscriptions,1
+tara,2026-09-18,13:00,Substack,serial story chapter,serial story chapter #2,3087,218,42,subscriptions,18
+tara,2026-09-23,13:00,Substack,writing process note,writing process note #2,2495,131,13,subscriptions,6
+tara,2026-09-27,08:00,Substack,book recommendation list,book recommendation list #2,896,24,2,subscriptions,1
+tara,2026-10-02,08:00,Substack,serial story chapter,serial story chapter #3,3195,302,41,subscriptions,23
+tara,2026-10-08,19:00,Substack,writing process note,writing process note #3,2799,153,17,subscriptions,7
+tara,2026-10-14,13:00,Substack,book recommendation list,book recommendation list #3,990,34,2,subscriptions,1
+tara,2026-10-20,08:00,Substack,serial story chapter,serial story chapter #4,2862,280,42,subscriptions,13
+tara,2026-10-26,08:00,Substack,writing process note,writing process note #4,2828,149,20,subscriptions,10
+tara,2026-10-31,13:00,Substack,book recommendation list,book recommendation list #4,793,25,1,subscriptions,0
+tara,2026-11-06,21:00,Substack,serial story chapter,serial story chapter #5,3087,279,30,subscriptions,17
+tara,2026-11-11,19:00,Substack,writing process note,writing process note #5,2294,136,13,subscriptions,6
+tara,2026-11-15,08:00,Substack,book recommendation list,book recommendation list #5,1269,44,3,subscriptions,1
+tara,2026-11-19,13:00,Substack,serial story chapter,serial story chapter #6,4297,271,55,subscriptions,24
+tara,2026-11-25,21:00,Substack,writing process note,writing process note #6,2052,151,17,subscriptions,6
+tara,2026-11-29,21:00,Substack,book recommendation list,book recommendation list #6,1153,50,2,subscriptions,1
+aman,2026-09-02,13:00,YouTube,everyday mystery experiment,everyday mystery experiment #1,17710,1374,175,new subscribers,102
+aman,2026-09-06,19:00,YouTube,myth test,myth test #1,9383,583,59,new subscribers,32
+aman,2026-09-11,19:00,YouTube,lab equipment tour,lab equipment tour #1,4893,168,10,new subscribers,2
+aman,2026-09-17,13:00,YouTube,everyday mystery experiment,everyday mystery experiment #2,12903,1063,181,new subscribers,63
+aman,2026-09-21,21:00,YouTube,myth test,myth test #2,14500,1084,127,new subscribers,53
+aman,2026-09-25,21:00,YouTube,lab equipment tour,lab equipment tour #2,4809,202,7,new subscribers,3
+aman,2026-09-30,08:00,YouTube,everyday mystery experiment,everyday mystery experiment #3,14102,1096,170,new subscribers,85
+aman,2026-10-05,19:00,YouTube,myth test,myth test #3,9117,461,62,new subscribers,33
+aman,2026-10-09,13:00,YouTube,lab equipment tour,lab equipment tour #3,4674,134,8,new subscribers,3
+aman,2026-10-15,08:00,YouTube,everyday mystery experiment,everyday mystery experiment #4,14853,1384,213,new subscribers,99
+aman,2026-10-20,13:00,YouTube,myth test,myth test #4,10508,666,81,new subscribers,36
+aman,2026-10-26,08:00,YouTube,lab equipment tour,lab equipment tour #4,4912,135,11,new subscribers,3
+aman,2026-11-01,19:00,YouTube,everyday mystery experiment,everyday mystery experiment #5,22114,1623,311,new subscribers,157
+aman,2026-11-06,21:00,YouTube,myth test,myth test #5,10295,744,71,new subscribers,37
+aman,2026-11-11,19:00,YouTube,lab equipment tour,lab equipment tour #5,4901,132,11,new subscribers,3
+aman,2026-11-15,21:00,YouTube,everyday mystery experiment,everyday mystery experiment #6,17522,1730,165,new subscribers,98
+aman,2026-11-19,19:00,YouTube,myth test,myth test #6,15463,1057,128,new subscribers,48
+aman,2026-11-23,08:00,YouTube,lab equipment tour,lab equipment tour #6,5177,222,10,new subscribers,3
+zoya,2026-09-02,13:00,Instagram,honest product diary,honest product diary #1,14834,951,156,saves,103
+zoya,2026-09-06,13:00,Instagram,routine tutorial,routine tutorial #1,7535,398,62,saves,24
+zoya,2026-09-11,21:00,Instagram,sponsored-style flat lay,sponsored-style flat lay #1,4350,122,10,saves,3
+zoya,2026-09-15,21:00,Instagram,honest product diary,honest product diary #2,12858,1025,154,saves,69
+zoya,2026-09-19,13:00,Instagram,routine tutorial,routine tutorial #2,8327,510,50,saves,22
+zoya,2026-09-25,21:00,Instagram,sponsored-style flat lay,sponsored-style flat lay #2,4614,134,11,saves,3
+zoya,2026-09-30,08:00,Instagram,honest product diary,honest product diary #3,16463,1248,241,saves,112
+zoya,2026-10-05,19:00,Instagram,routine tutorial,routine tutorial #3,10096,671,83,saves,31
+zoya,2026-10-10,08:00,Instagram,sponsored-style flat lay,sponsored-style flat lay #3,5328,170,9,saves,3
+zoya,2026-10-15,21:00,Instagram,honest product diary,honest product diary #4,13567,1174,123,saves,65
+zoya,2026-10-19,21:00,Instagram,routine tutorial,routine tutorial #4,8612,439,65,saves,22
+zoya,2026-10-24,21:00,Instagram,sponsored-style flat lay,sponsored-style flat lay #4,5871,219,14,saves,4
+zoya,2026-10-28,19:00,Instagram,honest product diary,honest product diary #5,12287,1188,157,saves,78
+zoya,2026-11-01,19:00,Instagram,routine tutorial,routine tutorial #5,12016,585,64,saves,31
+zoya,2026-11-05,19:00,Instagram,sponsored-style flat lay,sponsored-style flat lay #5,4384,142,7,saves,2
+zoya,2026-11-11,08:00,Instagram,honest product diary,honest product diary #6,19836,1560,242,saves,98
+zoya,2026-11-15,19:00,Instagram,routine tutorial,routine tutorial #6,11750,851,85,saves,31
+zoya,2026-11-21,19:00,Instagram,sponsored-style flat lay,sponsored-style flat lay #6,4015,164,8,saves,2
+karan,2026-09-03,21:00,YouTube,ownership cost video,ownership cost video #1,13205,1225,121,new subscribers,73
+karan,2026-09-07,21:00,YouTube,city mileage test,city mileage test #1,8910,660,59,new subscribers,32
+karan,2026-09-11,13:00,YouTube,showroom walkaround,showroom walkaround #1,4535,145,8,new subscribers,2
+karan,2026-09-15,08:00,YouTube,ownership cost video,ownership cost video #2,11626,771,109,new subscribers,83
+karan,2026-09-20,21:00,YouTube,city mileage test,city mileage test #2,9893,693,64,new subscribers,34
+karan,2026-09-26,13:00,YouTube,showroom walkaround,showroom walkaround #2,3429,115,7,new subscribers,2
+karan,2026-09-30,19:00,YouTube,ownership cost video,ownership cost video #3,14179,1316,172,new subscribers,95
+karan,2026-10-06,21:00,YouTube,city mileage test,city mileage test #3,11487,610,86,new subscribers,37
+karan,2026-10-12,08:00,YouTube,showroom walkaround,showroom walkaround #3,3344,88,8,new subscribers,2
+karan,2026-10-17,13:00,YouTube,ownership cost video,ownership cost video #4,13140,1008,180,new subscribers,94
+karan,2026-10-23,21:00,YouTube,city mileage test,city mileage test #4,7894,519,49,new subscribers,22
+karan,2026-10-28,21:00,YouTube,showroom walkaround,showroom walkaround #4,4013,151,6,new subscribers,3
+karan,2026-11-02,19:00,YouTube,ownership cost video,ownership cost video #5,13447,906,146,new subscribers,66
+karan,2026-11-08,13:00,YouTube,city mileage test,city mileage test #5,9493,452,80,new subscribers,26
+karan,2026-11-14,19:00,YouTube,showroom walkaround,showroom walkaround #5,5121,153,10,new subscribers,4
+karan,2026-11-18,19:00,YouTube,ownership cost video,ownership cost video #6,11251,929,135,new subscribers,82
+karan,2026-11-23,21:00,YouTube,city mileage test,city mileage test #6,10631,643,75,new subscribers,35
+karan,2026-11-28,08:00,YouTube,showroom walkaround,showroom walkaround #6,4434,163,8,new subscribers,3
+ritu,2026-09-03,13:00,Instagram,desk stretch reel,desk stretch reel #1,6503,619,96,sign-ups,39
+ritu,2026-09-08,19:00,Instagram,beginner pose correction,beginner pose correction #1,5220,343,41,sign-ups,12
+ritu,2026-09-13,08:00,Instagram,sunrise photo,sunrise photo #1,1815,74,4,sign-ups,1
+ritu,2026-09-18,21:00,Instagram,desk stretch reel,desk stretch reel #2,7373,629,90,sign-ups,51
+ritu,2026-09-22,13:00,Instagram,beginner pose correction,beginner pose correction #2,4780,274,26,sign-ups,15
+ritu,2026-09-26,08:00,Instagram,sunrise photo,sunrise photo #2,1915,73,3,sign-ups,1
+ritu,2026-10-02,08:00,Instagram,desk stretch reel,desk stretch reel #3,7632,738,87,sign-ups,37
+ritu,2026-10-06,13:00,Instagram,beginner pose correction,beginner pose correction #3,5347,269,42,sign-ups,17
+ritu,2026-10-12,13:00,Instagram,sunrise photo,sunrise photo #3,2560,93,5,sign-ups,1
+ritu,2026-10-16,08:00,Instagram,desk stretch reel,desk stretch reel #4,7268,445,69,sign-ups,53
+ritu,2026-10-21,21:00,Instagram,beginner pose correction,beginner pose correction #4,5919,410,32,sign-ups,13
+ritu,2026-10-27,13:00,Instagram,sunrise photo,sunrise photo #4,2012,65,3,sign-ups,1
+ritu,2026-10-31,08:00,Instagram,desk stretch reel,desk stretch reel #5,8772,649,103,sign-ups,50
+ritu,2026-11-04,21:00,Instagram,beginner pose correction,beginner pose correction #5,4524,283,39,sign-ups,13
+ritu,2026-11-10,13:00,Instagram,sunrise photo,sunrise photo #5,1980,53,5,sign-ups,1
+ritu,2026-11-15,21:00,Instagram,desk stretch reel,desk stretch reel #6,5776,417,73,sign-ups,43
+ritu,2026-11-20,08:00,Instagram,beginner pose correction,beginner pose correction #6,6724,352,44,sign-ups,22
+ritu,2026-11-24,21:00,Instagram,sunrise photo,sunrise photo #6,2246,93,4,sign-ups,2
+sameer,2026-09-02,19:00,LinkedIn,founder mistake story,founder mistake story #1,5654,429,63,enquiries,31
+sameer,2026-09-07,08:00,LinkedIn,team behind the counter,team behind the counter #1,4877,360,33,enquiries,18
+sameer,2026-09-13,13:00,LinkedIn,discount offer,discount offer #1,2010,69,4,enquiries,1
+sameer,2026-09-18,19:00,LinkedIn,founder mistake story,founder mistake story #2,8408,775,88,enquiries,41
+sameer,2026-09-22,13:00,LinkedIn,team behind the counter,team behind the counter #2,4868,300,34,enquiries,17
+sameer,2026-09-26,19:00,LinkedIn,discount offer,discount offer #2,1979,59,4,enquiries,1
+sameer,2026-10-02,21:00,LinkedIn,founder mistake story,founder mistake story #3,6866,551,71,enquiries,40
+sameer,2026-10-06,19:00,LinkedIn,team behind the counter,team behind the counter #3,6949,437,47,enquiries,26
+sameer,2026-10-12,13:00,LinkedIn,discount offer,discount offer #3,2153,61,5,enquiries,1
+sameer,2026-10-16,19:00,LinkedIn,founder mistake story,founder mistake story #4,8487,759,115,enquiries,39
+sameer,2026-10-22,19:00,LinkedIn,team behind the counter,team behind the counter #4,6079,276,47,enquiries,20
+sameer,2026-10-26,08:00,LinkedIn,discount offer,discount offer #4,2319,64,6,enquiries,2
+sameer,2026-10-31,19:00,LinkedIn,founder mistake story,founder mistake story #5,7262,461,78,enquiries,50
+sameer,2026-11-05,21:00,LinkedIn,team behind the counter,team behind the counter #5,5409,380,37,enquiries,17
+sameer,2026-11-11,13:00,LinkedIn,discount offer,discount offer #5,3103,132,5,enquiries,2
+sameer,2026-11-17,21:00,LinkedIn,founder mistake story,founder mistake story #6,9695,591,128,enquiries,57
+sameer,2026-11-22,08:00,LinkedIn,team behind the counter,team behind the counter #6,5795,292,33,enquiries,21
+sameer,2026-11-28,08:00,LinkedIn,discount offer,discount offer #6,2329,78,5,enquiries,1
+divya,2026-09-02,13:00,TikTok,slow step tutorial,slow step tutorial #1,25807,2137,343,new follows,136
+divya,2026-09-07,19:00,TikTok,behind the scenes practice,behind the scenes practice #1,19217,1404,108,new follows,65
+divya,2026-09-13,08:00,TikTok,final performance,final performance #1,6860,285,14,new follows,5
+divya,2026-09-17,08:00,TikTok,slow step tutorial,slow step tutorial #2,28245,2589,290,new follows,205
+divya,2026-09-23,21:00,TikTok,behind the scenes practice,behind the scenes practice #2,22133,1457,147,new follows,75
+divya,2026-09-27,08:00,TikTok,final performance,final performance #2,7080,229,17,new follows,4
+divya,2026-10-02,21:00,TikTok,slow step tutorial,slow step tutorial #3,29368,2360,384,new follows,150
+divya,2026-10-08,13:00,TikTok,behind the scenes practice,behind the scenes practice #3,19083,1139,113,new follows,70
+divya,2026-10-14,13:00,TikTok,final performance,final performance #3,7239,313,15,new follows,4
+divya,2026-10-18,13:00,TikTok,slow step tutorial,slow step tutorial #4,34121,2536,391,new follows,174
+divya,2026-10-23,21:00,TikTok,behind the scenes practice,behind the scenes practice #4,16044,1045,98,new follows,42
+divya,2026-10-29,13:00,TikTok,final performance,final performance #4,9303,397,17,new follows,5
+divya,2026-11-04,13:00,TikTok,slow step tutorial,slow step tutorial #5,23479,1722,326,new follows,144
+divya,2026-11-08,13:00,TikTok,behind the scenes practice,behind the scenes practice #5,22021,1386,151,new follows,75
+divya,2026-11-12,19:00,TikTok,final performance,final performance #5,7071,187,14,new follows,3
+divya,2026-11-17,08:00,TikTok,slow step tutorial,slow step tutorial #6,26608,2343,311,new follows,129
+divya,2026-11-22,19:00,TikTok,behind the scenes practice,behind the scenes practice #6,20287,1089,146,new follows,47
+divya,2026-11-27,21:00,TikTok,final performance,final performance #6,11252,312,25,new follows,8
+neil,2026-09-02,19:00,Podcast,guest turning-point clip,guest turning-point clip #1,4568,276,66,new follows,29
+neil,2026-09-08,19:00,Podcast,listener question episode,listener question episode #1,2994,193,17,new follows,10
+neil,2026-09-12,13:00,Podcast,episode announcement,episode announcement #1,1397,44,2,new follows,1
+neil,2026-09-18,19:00,Podcast,guest turning-point clip,guest turning-point clip #2,3457,310,38,new follows,17
+neil,2026-09-23,19:00,Podcast,listener question episode,listener question episode #2,2671,131,23,new follows,9
+neil,2026-09-28,08:00,Podcast,episode announcement,episode announcement #2,1106,31,3,new follows,1
+neil,2026-10-04,08:00,Podcast,guest turning-point clip,guest turning-point clip #3,4081,399,49,new follows,24
+neil,2026-10-08,08:00,Podcast,listener question episode,listener question episode #3,3787,187,23,new follows,9
+neil,2026-10-14,08:00,Podcast,episode announcement,episode announcement #3,1624,70,4,new follows,1
+neil,2026-10-18,08:00,Podcast,guest turning-point clip,guest turning-point clip #4,4926,302,62,new follows,34
+neil,2026-10-24,19:00,Podcast,listener question episode,listener question episode #4,3019,142,16,new follows,10
+neil,2026-10-29,08:00,Podcast,episode announcement,episode announcement #4,1061,40,2,new follows,1
+neil,2026-11-02,08:00,Podcast,guest turning-point clip,guest turning-point clip #5,4299,334,53,new follows,24
+neil,2026-11-06,19:00,Podcast,listener question episode,listener question episode #5,3186,193,22,new follows,10
+neil,2026-11-12,21:00,Podcast,episode announcement,episode announcement #5,1658,71,4,new follows,1
+neil,2026-11-16,19:00,Podcast,guest turning-point clip,guest turning-point clip #6,5246,443,57,new follows,33
+neil,2026-11-21,13:00,Podcast,listener question episode,listener question episode #6,3305,178,21,new follows,12
+neil,2026-11-25,13:00,Podcast,episode announcement,episode announcement #6,1696,65,3,new follows,1

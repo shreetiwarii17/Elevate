@@ -1,4 +1,4 @@
-# CreatorMind
+# ELEVATE
 
 A social media engagement agent for content creators that learns from each creator's own results.
 
@@ -10,7 +10,7 @@ Three agents work in a Band Desktop room, using OpenCode:
 
 | Agent | Job |
 |---|---|
-| CreatorMind | Recalls memory and drafts posts |
+| Elevate | Recalls memory and drafts posts |
 | Reviewer | Checks drafts for voice, repetition, invented claims and safety |
 | Analyst | Finds what works from the creator's results |
 
